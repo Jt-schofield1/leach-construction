@@ -137,6 +137,7 @@ const services: ServiceDetail[] = [
       "Soffit & fascia replacement",
       "Full exterior makeovers",
     ],
+    image: "/images/project-siding.jpg",
   },
   {
     icon: Building,
@@ -149,6 +150,7 @@ const services: ServiceDetail[] = [
       "Workshop & storage spaces",
       "Concrete floor & electrical",
     ],
+    image: "/images/project-garage.jpg",
   },
   {
     icon: Wrench,
@@ -161,6 +163,7 @@ const services: ServiceDetail[] = [
       "Structural modifications",
       "Interior & exterior updates",
     ],
+    image: "/images/project-remodel.jpg",
   },
 ];
 

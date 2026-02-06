@@ -30,6 +30,7 @@ const services = [
     title: "ADDITIONS",
     description:
       "Expand your living space with seamless additions that blend perfectly with your existing home's architecture.",
+    image: "/images/project-addition.jpg",
   },
   {
     icon: ChefHat,
@@ -71,6 +72,7 @@ const services = [
     title: "SIDING",
     description:
       "Upgrade your home's exterior with durable, beautiful siding that improves curb appeal and energy efficiency.",
+    image: "/images/project-siding.jpg",
   },
 ];
 
